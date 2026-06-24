@@ -1,0 +1,1455 @@
+{
+  "ontology": {
+    "name": "Ming-Qing Court Ceramics Ontology",
+    "version": "0.3",
+    "namespace": "https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#",
+    "modeling_note": "Glaze/Clay/Shape/Motif/DecorationTechnique use rdfs:subClassOf taxonomy with OWL2 punning so they can also serve as relation values.",
+    "based_on": [
+      "《故宫博物院藏文物珍品大系·紫砂器》",
+      "《故宫博物院藏文物珍品大系·颜色釉》"
+    ]
+  },
+  "structural_classes": [
+    {
+      "name": "Artifact",
+      "parent": null,
+      "zh": "器物",
+      "en": "Artifact"
+    },
+    {
+      "name": "Maker",
+      "parent": null,
+      "zh": "制作主体",
+      "en": "Maker"
+    },
+    {
+      "name": "Craftsman",
+      "parent": "Maker",
+      "zh": "工匠",
+      "en": "Craftsman"
+    },
+    {
+      "name": "Kiln",
+      "parent": "Maker",
+      "zh": "窑口",
+      "en": "Kiln"
+    },
+    {
+      "name": "Dynasty",
+      "parent": null,
+      "zh": "朝代",
+      "en": "Dynasty"
+    },
+    {
+      "name": "ReignPeriod",
+      "parent": null,
+      "zh": "年号",
+      "en": "ReignPeriod"
+    },
+    {
+      "name": "Inscription",
+      "parent": null,
+      "zh": "款识",
+      "en": "Inscription"
+    },
+    {
+      "name": "Collection",
+      "parent": null,
+      "zh": "收藏来源",
+      "en": "Collection"
+    },
+    {
+      "name": "Material",
+      "parent": null,
+      "zh": "材质",
+      "en": "Material"
+    },
+    {
+      "name": "Studio",
+      "parent": "Maker",
+      "zh": "堂号 / 斋名",
+      "en": "Studio"
+    }
+  ],
+  "faceted_taxonomies": {
+    "Glaze": {
+      "zh": "釉色",
+      "en": "Glaze",
+      "parent": "Material",
+      "nodes": [
+        {
+          "name": "JihongGlaze",
+          "parent": "Glaze",
+          "zh": "霁红 / 祭红",
+          "en": "Jihong / Sacrificial Red"
+        },
+        {
+          "name": "LangyaoHongGlaze",
+          "parent": "Glaze",
+          "zh": "郎窑红 / 郎红",
+          "en": "Langyao Red"
+        },
+        {
+          "name": "JiangdouHongGlaze",
+          "parent": "Glaze",
+          "zh": "豇豆红",
+          "en": "Peachbloom"
+        },
+        {
+          "name": "FanHongGlaze",
+          "parent": "Glaze",
+          "zh": "矾红 / 铁红",
+          "en": "Iron Red"
+        },
+        {
+          "name": "YanzhiHongGlaze",
+          "parent": "Glaze",
+          "zh": "胭脂红 / 胭脂水",
+          "en": "Ruby / Carmine Red"
+        },
+        {
+          "name": "JilanGlaze",
+          "parent": "Glaze",
+          "zh": "霁蓝 / 祭蓝 / 霁青 / 宝石蓝 / 积蓝",
+          "en": "Sacrificial Blue"
+        },
+        {
+          "name": "SalanGlaze",
+          "parent": "Glaze",
+          "zh": "洒蓝",
+          "en": "Snowflake Blue"
+        },
+        {
+          "name": "TianlanGlaze",
+          "parent": "Glaze",
+          "zh": "天蓝",
+          "en": "Sky Blue"
+        },
+        {
+          "name": "JiaoHuangGlaze",
+          "parent": "Glaze",
+          "zh": "娇黄 / 浇黄",
+          "en": "Tender Yellow"
+        },
+        {
+          "name": "KongqueLvGlaze",
+          "parent": "Glaze",
+          "zh": "孔雀绿",
+          "en": "Peacock Green"
+        },
+        {
+          "name": "QiepiZiGlaze",
+          "parent": "Glaze",
+          "zh": "茄皮紫",
+          "en": "Aubergine Purple"
+        },
+        {
+          "name": "BaiGlaze",
+          "parent": "Glaze",
+          "zh": "白釉",
+          "en": "White Glaze"
+        },
+        {
+          "name": "TianbaiGlaze",
+          "parent": "Glaze",
+          "zh": "甜白",
+          "en": "Sweet White"
+        },
+        {
+          "name": "FenqingGlaze",
+          "parent": "Glaze",
+          "zh": "粉青",
+          "en": "Pale Celadon"
+        },
+        {
+          "name": "DongqingGlaze",
+          "parent": "Glaze",
+          "zh": "东青",
+          "en": "Dongqing Celadon"
+        },
+        {
+          "name": "DouqingGlaze",
+          "parent": "Glaze",
+          "zh": "豆青",
+          "en": "Bean Green"
+        },
+        {
+          "name": "WujinGlaze",
+          "parent": "Glaze",
+          "zh": "乌金",
+          "en": "Mirror Black"
+        },
+        {
+          "name": "YaobianGlaze",
+          "parent": "Glaze",
+          "zh": "窑变釉",
+          "en": "Flambe / Transmutation"
+        },
+        {
+          "name": "LujunGlaze",
+          "parent": "Glaze",
+          "zh": "炉钧釉",
+          "en": "Lujun"
+        },
+        {
+          "name": "ChangguanGlaze",
+          "parent": "Glaze",
+          "zh": "厂官釉 / 鳝鱼黄 / 蛇皮绿 / 黄斑点",
+          "en": "Changguan (Tea-dust)"
+        },
+        {
+          "name": "TonghongGlaze",
+          "parent": "Glaze",
+          "zh": "铜红釉",
+          "en": "Copper Red Glaze"
+        },
+        {
+          "name": "XianhongGlaze",
+          "parent": "Glaze",
+          "zh": "鲜红 / 永乐鲜红",
+          "en": "Fresh Red"
+        },
+        {
+          "name": "ShanhuHongGlaze",
+          "parent": "Glaze",
+          "zh": "珊瑚红",
+          "en": "Coral Red"
+        },
+        {
+          "name": "DanHuangGlaze",
+          "parent": "Glaze",
+          "zh": "淡黄 / 柠檬黄",
+          "en": "Light Yellow"
+        },
+        {
+          "name": "MiHuangGlaze",
+          "parent": "Glaze",
+          "zh": "米黄",
+          "en": "Millet Yellow"
+        },
+        {
+          "name": "HuiqingGlaze",
+          "parent": "Glaze",
+          "zh": "回青",
+          "en": "Huiqing Blue"
+        },
+        {
+          "name": "DehuaBaiGlaze",
+          "parent": "Glaze",
+          "zh": "德化白",
+          "en": "Dehua White"
+        },
+        {
+          "name": "ShufuGlaze",
+          "parent": "Glaze",
+          "zh": "枢府釉 / 卵白",
+          "en": "Shufu Glaze"
+        },
+        {
+          "name": "ChayemoGlaze",
+          "parent": "Glaze",
+          "zh": "茶叶末",
+          "en": "Tea-dust Glaze"
+        },
+        {
+          "name": "CuiqingGlaze",
+          "parent": "Glaze",
+          "zh": "翠青",
+          "en": "Cuiqing Green"
+        },
+        {
+          "name": "PingguoqingGlaze",
+          "parent": "Glaze",
+          "zh": "苹果青",
+          "en": "Apple Green"
+        },
+        {
+          "name": "GuapiLvGlaze",
+          "parent": "Glaze",
+          "zh": "瓜皮绿",
+          "en": "Melon Green"
+        },
+        {
+          "name": "SongshiLvGlaze",
+          "parent": "Glaze",
+          "zh": "松石绿",
+          "en": "Turquoise Green"
+        },
+        {
+          "name": "JiangGlaze",
+          "parent": "Glaze",
+          "zh": "酱釉",
+          "en": "Soy-brown Glaze"
+        },
+        {
+          "name": "FangRuGlaze",
+          "parent": "Glaze",
+          "zh": "仿汝釉",
+          "en": "Imitation Ru Glaze"
+        },
+        {
+          "name": "FangGeGlaze",
+          "parent": "Glaze",
+          "zh": "仿哥釉",
+          "en": "Imitation Ge Glaze"
+        },
+        {
+          "name": "FangGuanGlaze",
+          "parent": "Glaze",
+          "zh": "仿官釉",
+          "en": "Imitation Guan Glaze"
+        },
+        {
+          "name": "FangJunGlaze",
+          "parent": "Glaze",
+          "zh": "仿钧釉",
+          "en": "Imitation Jun Glaze"
+        },
+        {
+          "name": "FangDingGlaze",
+          "parent": "Glaze",
+          "zh": "仿定釉",
+          "en": "Imitation Ding Glaze"
+        },
+        {
+          "name": "FangLongquanGlaze",
+          "parent": "Glaze",
+          "zh": "仿龙泉釉",
+          "en": "Imitation Longquan Glaze"
+        },
+        {
+          "name": "TiexiuhuaGlaze",
+          "parent": "Glaze",
+          "zh": "铁锈花",
+          "en": "Rust-colored Glaze"
+        },
+        {
+          "name": "FangguyuGlaze",
+          "parent": "Glaze",
+          "zh": "仿古玉",
+          "en": "Imitation Ancient Jade"
+        },
+        {
+          "name": "QingjinLanGlaze",
+          "parent": "Glaze",
+          "zh": "青金蓝",
+          "en": "Lapis Lazuli Blue"
+        },
+        {
+          "name": "YijunGlaze",
+          "parent": "Glaze",
+          "zh": "仿宜兴釉 / 宜钧",
+          "en": "Imitation Yixing Glaze"
+        }
+      ]
+    },
+    "Clay": {
+      "zh": "泥料",
+      "en": "Clay",
+      "parent": "Material",
+      "nodes": [
+        {
+          "name": "Zini",
+          "parent": "Clay",
+          "zh": "紫泥",
+          "en": "Purple Clay"
+        },
+        {
+          "name": "Zhuni",
+          "parent": "Clay",
+          "zh": "朱泥",
+          "en": "Vermilion Clay"
+        },
+        {
+          "name": "Duanni",
+          "parent": "Clay",
+          "zh": "段泥 / 团泥",
+          "en": "Duan Clay"
+        },
+        {
+          "name": "BenshanLvni",
+          "parent": "Clay",
+          "zh": "本山绿泥",
+          "en": "Benshan Green Clay"
+        },
+        {
+          "name": "Songhuani",
+          "parent": "Clay",
+          "zh": "松花泥",
+          "en": "Songhua Clay"
+        },
+        {
+          "name": "Lipisha",
+          "parent": "Clay",
+          "zh": "梨皮砂",
+          "en": "Pear-skin Clay"
+        },
+        {
+          "name": "Huishupi",
+          "parent": "Clay",
+          "zh": "灰鼠皮",
+          "en": "Huishupi Clay"
+        },
+        {
+          "name": "Baini",
+          "parent": "Clay",
+          "zh": "白泥",
+          "en": "White Clay"
+        },
+        {
+          "name": "Wuni",
+          "parent": "Clay",
+          "zh": "乌泥",
+          "en": "Black Clay"
+        }
+      ]
+    },
+    "Shape": {
+      "zh": "器形",
+      "en": "Shape",
+      "parent": null,
+      "nodes": [
+        {
+          "name": "Meiping",
+          "parent": "Shape",
+          "zh": "梅瓶",
+          "en": "Meiping"
+        },
+        {
+          "name": "YuhuchunPing",
+          "parent": "Shape",
+          "zh": "玉壶春瓶",
+          "en": "Yuhuchun Vase"
+        },
+        {
+          "name": "SuantouPing",
+          "parent": "Shape",
+          "zh": "蒜头瓶",
+          "en": "Garlic-head Vase"
+        },
+        {
+          "name": "TiliangHu",
+          "parent": "Shape",
+          "zh": "提梁壶",
+          "en": "Loop-handle Pot"
+        },
+        {
+          "name": "SengmaoHu",
+          "parent": "Shape",
+          "zh": "僧帽壶",
+          "en": "Monk's-cap Pot"
+        },
+        {
+          "name": "Wan",
+          "parent": "Shape",
+          "zh": "碗",
+          "en": "Bowl"
+        },
+        {
+          "name": "GaozuWan",
+          "parent": "Shape",
+          "zh": "高足碗",
+          "en": "Stem Bowl"
+        },
+        {
+          "name": "Pan",
+          "parent": "Shape",
+          "zh": "盘",
+          "en": "Plate"
+        },
+        {
+          "name": "Zun",
+          "parent": "Shape",
+          "zh": "尊",
+          "en": "Zun"
+        },
+        {
+          "name": "TaibaiZun",
+          "parent": "Shape",
+          "zh": "太白尊",
+          "en": "Taibai Zun"
+        },
+        {
+          "name": "DenglongZun",
+          "parent": "Shape",
+          "zh": "灯笼尊",
+          "en": "Lantern Zun"
+        },
+        {
+          "name": "Lu",
+          "parent": "Shape",
+          "zh": "炉",
+          "en": "Censer"
+        },
+        {
+          "name": "Bitong",
+          "parent": "Shape",
+          "zh": "笔筒",
+          "en": "Brush Pot"
+        },
+        {
+          "name": "Xi",
+          "parent": "Shape",
+          "zh": "洗",
+          "en": "Brush Washer"
+        },
+        {
+          "name": "Gu",
+          "parent": "Shape",
+          "zh": "觚 / 花觚",
+          "en": "Gu Beaker"
+        },
+        {
+          "name": "DanshiPing",
+          "parent": "Shape",
+          "zh": "胆式瓶",
+          "en": "Gall-bladder Vase"
+        },
+        {
+          "name": "ChuandaiPing",
+          "parent": "Shape",
+          "zh": "穿带瓶",
+          "en": "Strap-ring Vase"
+        },
+        {
+          "name": "TianqiuPing",
+          "parent": "Shape",
+          "zh": "天球瓶",
+          "en": "Tianqiu Vase"
+        },
+        {
+          "name": "GuanyinPing",
+          "parent": "Shape",
+          "zh": "观音瓶",
+          "en": "Guanyin Vase"
+        },
+        {
+          "name": "HuluPing",
+          "parent": "Shape",
+          "zh": "葫芦瓶",
+          "en": "Gourd Vase"
+        },
+        {
+          "name": "TaoPing",
+          "parent": "Shape",
+          "zh": "套瓶",
+          "en": "Nested Vase"
+        },
+        {
+          "name": "JiaotaiPing",
+          "parent": "Shape",
+          "zh": "交泰瓶",
+          "en": "Interlocking Vase"
+        },
+        {
+          "name": "GaozuBei",
+          "parent": "Shape",
+          "zh": "高足杯",
+          "en": "Stem Cup"
+        },
+        {
+          "name": "Bei",
+          "parent": "Shape",
+          "zh": "杯",
+          "en": "Cup"
+        },
+        {
+          "name": "Die",
+          "parent": "Shape",
+          "zh": "碟",
+          "en": "Small Dish"
+        },
+        {
+          "name": "Guan",
+          "parent": "Shape",
+          "zh": "罐",
+          "en": "Jar"
+        },
+        {
+          "name": "GudingGuan",
+          "parent": "Shape",
+          "zh": "鼓钉罐",
+          "en": "Drum-nail Jar"
+        },
+        {
+          "name": "GaiGuan",
+          "parent": "Shape",
+          "zh": "盖罐",
+          "en": "Covered Jar"
+        },
+        {
+          "name": "SanzuLu",
+          "parent": "Shape",
+          "zh": "三足炉",
+          "en": "Tripod Censer"
+        },
+        {
+          "name": "ShuangerLu",
+          "parent": "Shape",
+          "zh": "双耳炉 / 双兽耳炉",
+          "en": "Double-eared Censer"
+        },
+        {
+          "name": "Bishan",
+          "parent": "Shape",
+          "zh": "笔山",
+          "en": "Brush Mountain"
+        },
+        {
+          "name": "Yan",
+          "parent": "Shape",
+          "zh": "砚",
+          "en": "Inkstone"
+        },
+        {
+          "name": "Shuiyu",
+          "parent": "Shape",
+          "zh": "水盂 / 水丞",
+          "en": "Water Coupe"
+        },
+        {
+          "name": "Huacha",
+          "parent": "Shape",
+          "zh": "花插",
+          "en": "Flower Holder"
+        },
+        {
+          "name": "Huajiao",
+          "parent": "Shape",
+          "zh": "花浇",
+          "en": "Watering Pot"
+        },
+        {
+          "name": "Hu",
+          "parent": "Shape",
+          "zh": "茶壶 / 壶",
+          "en": "Teapot"
+        },
+        {
+          "name": "ZhiHu",
+          "parent": "Shape",
+          "zh": "执壶",
+          "en": "Ewer"
+        },
+        {
+          "name": "DuanbaHu",
+          "parent": "Shape",
+          "zh": "端把壶",
+          "en": "Straight-handle Pot"
+        },
+        {
+          "name": "BianHu",
+          "parent": "Shape",
+          "zh": "扁壶 / 扁圆壶",
+          "en": "Flat Pot"
+        },
+        {
+          "name": "YuanHu",
+          "parent": "Shape",
+          "zh": "圆壶",
+          "en": "Round Pot"
+        },
+        {
+          "name": "FangHu",
+          "parent": "Shape",
+          "zh": "方壶 / 四方壶",
+          "en": "Square Pot"
+        },
+        {
+          "name": "LiufangHu",
+          "parent": "Shape",
+          "zh": "六方壶",
+          "en": "Hexagonal Pot"
+        },
+        {
+          "name": "GuashiHu",
+          "parent": "Shape",
+          "zh": "瓜式壶",
+          "en": "Melon-shaped Pot"
+        },
+        {
+          "name": "FudoushiHu",
+          "parent": "Shape",
+          "zh": "覆斗式壶",
+          "en": "Pyramidal Pot"
+        },
+        {
+          "name": "JinglanHu",
+          "parent": "Shape",
+          "zh": "井栏壶",
+          "en": "Well-fence Pot"
+        },
+        {
+          "name": "GaoJinglanHu",
+          "parent": "Shape",
+          "zh": "高井栏壶",
+          "en": "High Well-fence Pot"
+        },
+        {
+          "name": "RuzuHu",
+          "parent": "Shape",
+          "zh": "乳足壶",
+          "en": "Three-breast-legged Pot"
+        },
+        {
+          "name": "TaoshiShuiZhu",
+          "parent": "Shape",
+          "zh": "桃式水注",
+          "en": "Peach-shaped Ewer"
+        },
+        {
+          "name": "ChayeGuan",
+          "parent": "Shape",
+          "zh": "茶叶罐",
+          "en": "Tea Caddy"
+        },
+        {
+          "name": "GaiWan",
+          "parent": "Shape",
+          "zh": "茶碗 / 盖碗",
+          "en": "Covered Cup"
+        }
+      ]
+    },
+    "Motif": {
+      "zh": "纹饰",
+      "en": "Motif",
+      "parent": null,
+      "nodes": [
+        {
+          "name": "YunlongMotif",
+          "parent": "Motif",
+          "zh": "云龙纹",
+          "en": "Cloud-Dragon"
+        },
+        {
+          "name": "FengchuanhuaMotif",
+          "parent": "Motif",
+          "zh": "凤穿花",
+          "en": "Phoenix-through-Flowers"
+        },
+        {
+          "name": "YuzaoMotif",
+          "parent": "Motif",
+          "zh": "鱼藻 / 鱼莲",
+          "en": "Fish-and-Waterweed"
+        },
+        {
+          "name": "ChanzhilianMotif",
+          "parent": "Motif",
+          "zh": "缠枝莲",
+          "en": "Scrolling Lotus"
+        },
+        {
+          "name": "ZhezhilianMotif",
+          "parent": "Motif",
+          "zh": "折枝莲",
+          "en": "Broken-branch Lotus"
+        },
+        {
+          "name": "JiaoyeMotif",
+          "parent": "Motif",
+          "zh": "蕉叶",
+          "en": "Banana-leaf"
+        },
+        {
+          "name": "HaishuiMotif",
+          "parent": "Motif",
+          "zh": "海水",
+          "en": "Sea-wave"
+        },
+        {
+          "name": "LongMotif",
+          "parent": "Motif",
+          "zh": "龙纹",
+          "en": "Dragon"
+        },
+        {
+          "name": "FengMotif",
+          "parent": "Motif",
+          "zh": "凤纹",
+          "en": "Phoenix"
+        },
+        {
+          "name": "TuanfengMotif",
+          "parent": "Motif",
+          "zh": "团凤",
+          "en": "Medallion Phoenix"
+        },
+        {
+          "name": "TuanlongMotif",
+          "parent": "Motif",
+          "zh": "团龙",
+          "en": "Medallion Dragon"
+        },
+        {
+          "name": "KuilongMotif",
+          "parent": "Motif",
+          "zh": "夔龙 / 夔纹",
+          "en": "Kuilong Dragon"
+        },
+        {
+          "name": "BianfuMotif",
+          "parent": "Motif",
+          "zh": "蝙蝠",
+          "en": "Bat"
+        },
+        {
+          "name": "NiuMotif",
+          "parent": "Motif",
+          "zh": "牛纹",
+          "en": "Ox"
+        },
+        {
+          "name": "JiMotif",
+          "parent": "Motif",
+          "zh": "鸡纹",
+          "en": "Rooster"
+        },
+        {
+          "name": "LuMotif",
+          "parent": "Motif",
+          "zh": "鹿纹",
+          "en": "Deer"
+        },
+        {
+          "name": "RenwuMotif",
+          "parent": "Motif",
+          "zh": "人物",
+          "en": "Figure"
+        },
+        {
+          "name": "LianbanMotif",
+          "parent": "Motif",
+          "zh": "莲瓣",
+          "en": "Lotus Petal"
+        },
+        {
+          "name": "MudanMotif",
+          "parent": "Motif",
+          "zh": "牡丹",
+          "en": "Peony"
+        },
+        {
+          "name": "JuhuaMotif",
+          "parent": "Motif",
+          "zh": "菊花",
+          "en": "Chrysanthemum"
+        },
+        {
+          "name": "MeihuaMotif",
+          "parent": "Motif",
+          "zh": "梅花",
+          "en": "Plum Blossom"
+        },
+        {
+          "name": "TaoMotif",
+          "parent": "Motif",
+          "zh": "桃",
+          "en": "Peach"
+        },
+        {
+          "name": "HuaniaoMotif",
+          "parent": "Motif",
+          "zh": "花鸟",
+          "en": "Flower-and-Bird"
+        },
+        {
+          "name": "HuahuiMotif",
+          "parent": "Motif",
+          "zh": "花卉 / 花草",
+          "en": "Floral Motif"
+        },
+        {
+          "name": "ShidiMotif",
+          "parent": "Motif",
+          "zh": "柿蒂纹",
+          "en": "Persimmon calyx"
+        },
+        {
+          "name": "ShanshuiMotif",
+          "parent": "Motif",
+          "zh": "山水",
+          "en": "Landscape"
+        },
+        {
+          "name": "ShanshiMotif",
+          "parent": "Motif",
+          "zh": "山石",
+          "en": "Rockery"
+        },
+        {
+          "name": "ShumuMotif",
+          "parent": "Motif",
+          "zh": "树木",
+          "en": "Tree"
+        },
+        {
+          "name": "RuyiMotif",
+          "parent": "Motif",
+          "zh": "如意头 / 如意纹",
+          "en": "Ruyi Scepter"
+        },
+        {
+          "name": "HuiMotif",
+          "parent": "Motif",
+          "zh": "回纹",
+          "en": "Fret Motif"
+        },
+        {
+          "name": "JihouMotif",
+          "parent": "Motif",
+          "zh": "几何",
+          "en": "Geometric"
+        },
+        {
+          "name": "XianMotif",
+          "parent": "Motif",
+          "zh": "弦纹",
+          "en": "Bow-string line"
+        }
+      ]
+    },
+    "DecorationTechnique": {
+      "zh": "装饰技法",
+      "en": "DecorationTechnique",
+      "parent": null,
+      "nodes": [
+        {
+          "name": "Kehua",
+          "parent": "DecorationTechnique",
+          "zh": "刻花 / 镑刻",
+          "en": "Incising"
+        },
+        {
+          "name": "Yinhua",
+          "parent": "DecorationTechnique",
+          "zh": "印花 / 刻印",
+          "en": "Molded Relief"
+        },
+        {
+          "name": "Anhua",
+          "parent": "DecorationTechnique",
+          "zh": "暗花 / 暗刻 / 暗印",
+          "en": "Hidden Decoration"
+        },
+        {
+          "name": "Tudiao",
+          "parent": "DecorationTechnique",
+          "zh": "凸花 / 凸雕 / 浮雕",
+          "en": "Relief Carving"
+        },
+        {
+          "name": "Duihui",
+          "parent": "DecorationTechnique",
+          "zh": "堆绘 / 彩泥堆绘",
+          "en": "Slip-trailing"
+        },
+        {
+          "name": "Miaojin",
+          "parent": "DecorationTechnique",
+          "zh": "描金",
+          "en": "Gilding"
+        },
+        {
+          "name": "HuaFalang",
+          "parent": "DecorationTechnique",
+          "zh": "画珐琅 / 珐琅彩",
+          "en": "Painted Enamel"
+        },
+        {
+          "name": "Diaoqi",
+          "parent": "DecorationTechnique",
+          "zh": "雕漆",
+          "en": "Carved Lacquer"
+        },
+        {
+          "name": "BaoYin",
+          "parent": "DecorationTechnique",
+          "zh": "包银",
+          "en": "Silver Mounting"
+        },
+        {
+          "name": "BaoXi",
+          "parent": "DecorationTechnique",
+          "zh": "包锡",
+          "en": "Pewter Mounting"
+        },
+        {
+          "name": "Loukong",
+          "parent": "DecorationTechnique",
+          "zh": "镂空",
+          "en": "Openwork"
+        },
+        {
+          "name": "BaoQi",
+          "parent": "DecorationTechnique",
+          "zh": "包漆",
+          "en": "Lacquer Mounting"
+        },
+        {
+          "name": "Huahua",
+          "parent": "DecorationTechnique",
+          "zh": "划花",
+          "en": "Incised floral decoration"
+        },
+        {
+          "name": "Moyin",
+          "parent": "DecorationTechnique",
+          "zh": "模印",
+          "en": "Molded impression"
+        },
+        {
+          "name": "Yinke",
+          "parent": "DecorationTechnique",
+          "zh": "阴刻",
+          "en": "Intaglio Carving"
+        },
+        {
+          "name": "Yangke",
+          "parent": "DecorationTechnique",
+          "zh": "阳刻",
+          "en": "Cameo Carving"
+        }
+      ]
+    }
+  },
+  "object_properties": [
+    {
+      "name": "madeBy",
+      "domain": "Artifact",
+      "range": "Maker",
+      "zh": "制作"
+    },
+    {
+      "name": "belongsToDynasty",
+      "domain": "Artifact",
+      "range": "Dynasty",
+      "zh": "属朝代"
+    },
+    {
+      "name": "belongsToReign",
+      "domain": "Artifact",
+      "range": "ReignPeriod",
+      "zh": "属年号"
+    },
+    {
+      "name": "hasShape",
+      "domain": "Artifact",
+      "range": "Shape",
+      "zh": "器形为"
+    },
+    {
+      "name": "hasGlaze",
+      "domain": "Artifact",
+      "range": "Glaze",
+      "zh": "施釉"
+    },
+    {
+      "name": "hasClay",
+      "domain": "Artifact",
+      "range": "Clay",
+      "zh": "用泥"
+    },
+    {
+      "name": "hasMotif",
+      "domain": "Artifact",
+      "range": "Motif",
+      "zh": "饰以"
+    },
+    {
+      "name": "hasTechnique",
+      "domain": "Artifact",
+      "range": "DecorationTechnique",
+      "zh": "施技法"
+    },
+    {
+      "name": "hasInscription",
+      "domain": "Artifact",
+      "range": "Inscription",
+      "zh": "带款"
+    },
+    {
+      "name": "collectedAt",
+      "domain": "Artifact",
+      "range": "Collection",
+      "zh": "藏于"
+    },
+    {
+      "name": "imitates",
+      "domain": "Artifact",
+      "range": "Kiln",
+      "zh": "仿"
+    },
+    {
+      "name": "reignOf",
+      "domain": "ReignPeriod",
+      "range": "Dynasty",
+      "zh": "属朝代"
+    }
+  ],
+  "datatype_properties": [
+    {
+      "name": "inscriptionText",
+      "domain": "Inscription",
+      "range": "xsd:string",
+      "zh": "款识文字"
+    },
+    {
+      "name": "inscriptionScript",
+      "domain": "Inscription",
+      "range": "xsd:string",
+      "zh": "字体"
+    },
+    {
+      "name": "inscriptionPosition",
+      "domain": "Inscription",
+      "range": "xsd:string",
+      "zh": "款识位置"
+    },
+    {
+      "name": "inscriptionShape",
+      "domain": "Inscription",
+      "range": "xsd:string",
+      "zh": "款识印形"
+    },
+    {
+      "name": "height",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "通高 / cm"
+    },
+    {
+      "name": "mouthDiameter",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "口径 / cm"
+    },
+    {
+      "name": "footDiameter",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "足径 / cm"
+    },
+    {
+      "name": "bottomDiameter",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "底径 / cm"
+    },
+    {
+      "name": "length",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "长 / cm"
+    },
+    {
+      "name": "width",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "宽 / cm"
+    },
+    {
+      "name": "footDistance",
+      "domain": "Artifact",
+      "range": "xsd:decimal",
+      "zh": "足距 / cm"
+    }
+  ],
+  "named_individuals": {
+    "Dynasty": [
+      {
+        "name": "Ming",
+        "zh": "明"
+      },
+      {
+        "name": "Qing",
+        "zh": "清"
+      }
+    ],
+    "ReignPeriod": [
+      {
+        "name": "Yongle",
+        "zh": "永乐",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Xuande",
+        "zh": "宣德",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Chenghua",
+        "zh": "成化",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Hongzhi",
+        "zh": "弘治",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Zhengde",
+        "zh": "正德",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Jiajing",
+        "zh": "嘉靖",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Wanli",
+        "zh": "万历",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Kangxi",
+        "zh": "康熙",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Yongzheng",
+        "zh": "雍正",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Qianlong",
+        "zh": "乾隆",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Jiaqing",
+        "zh": "嘉庆",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Daoguang",
+        "zh": "道光",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Xianfeng",
+        "zh": "咸丰",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Tongzhi",
+        "zh": "同治",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Guangxu",
+        "zh": "光绪",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Xuantong",
+        "zh": "宣统",
+        "reignOf": "Qing"
+      },
+      {
+        "name": "Longqing",
+        "zh": "隆庆",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Taichang",
+        "zh": "泰昌",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Tianqi",
+        "zh": "天启",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Chongzhen",
+        "zh": "崇祯",
+        "reignOf": "Ming"
+      },
+      {
+        "name": "Shunzhi",
+        "zh": "顺治",
+        "reignOf": "Qing"
+      }
+    ],
+    "Kiln": [
+      {
+        "name": "JingdezhenImperialKiln",
+        "zh": "景德镇御窑厂 / 景德镇官窑"
+      },
+      {
+        "name": "YixingKiln",
+        "zh": "宜兴窑"
+      },
+      {
+        "name": "LongquanKiln",
+        "zh": "龙泉窑"
+      },
+      {
+        "name": "DehuaKiln",
+        "zh": "德化窑"
+      },
+      {
+        "name": "CizhouKiln",
+        "zh": "磁州窑"
+      },
+      {
+        "name": "GuanKiln",
+        "zh": "宋官窑"
+      },
+      {
+        "name": "RuKiln",
+        "zh": "宋汝窑"
+      },
+      {
+        "name": "GeKiln",
+        "zh": "宋哥窑"
+      },
+      {
+        "name": "JunKiln",
+        "zh": "宋钧窑"
+      },
+      {
+        "name": "DingKiln",
+        "zh": "宋定窑"
+      },
+      {
+        "name": "JingdezhenCivilianKiln",
+        "zh": "景德镇民窑"
+      }
+    ],
+    "Craftsman": [
+      {
+        "name": "ShiDabin",
+        "zh": "时大彬"
+      },
+      {
+        "name": "ChenMingyuan",
+        "zh": "陈鸣远"
+      },
+      {
+        "name": "GongChun",
+        "zh": "供春"
+      },
+      {
+        "name": "XuYouquan",
+        "zh": "徐友泉"
+      },
+      {
+        "name": "ChenZhongmei",
+        "zh": "陈仲美"
+      },
+      {
+        "name": "YangPengnian",
+        "zh": "杨彭年"
+      },
+      {
+        "name": "ChenMansheng",
+        "zh": "陈曼生"
+      },
+      {
+        "name": "HuangYulin",
+        "zh": "黄玉麟"
+      },
+      {
+        "name": "TangYing",
+        "zh": "唐英 / 督陶官"
+      },
+      {
+        "name": "ChenYongqing",
+        "zh": "陈用卿"
+      },
+      {
+        "name": "ShaoYuanxiang",
+        "zh": "邵元祥"
+      },
+      {
+        "name": "XiangShengsi",
+        "zh": "项圣思"
+      },
+      {
+        "name": "ShaoYoulan",
+        "zh": "邵友兰"
+      },
+      {
+        "name": "ShaoYouting",
+        "zh": "邵友廷"
+      },
+      {
+        "name": "ZhuShimei",
+        "zh": "朱石梅"
+      },
+      {
+        "name": "JiangZhenxiang",
+        "zh": "蒋贞祥"
+      },
+      {
+        "name": "FanDasheng",
+        "zh": "范大生"
+      },
+      {
+        "name": "ShaoBangqi",
+        "zh": "邵邦祈"
+      },
+      {
+        "name": "YuGuoliang",
+        "zh": "俞国良"
+      },
+      {
+        "name": "WuDacheng",
+        "zh": "吴大澂"
+      },
+      {
+        "name": "DuanFang",
+        "zh": "端方"
+      }
+    ],
+    "Collection": [
+      {
+        "name": "QingCourtCollection",
+        "zh": "清宫旧藏"
+      },
+      {
+        "name": "GuwuChenliesoCollection",
+        "zh": "古物陈列所旧藏"
+      },
+      {
+        "name": "NewAcquisition",
+        "zh": "新入藏 / 新字号"
+      }
+    ],
+    "Studio": [
+      {
+        "name": "BaohuaAn",
+        "zh": "宝华庵"
+      },
+      {
+        "name": "XingyouHengTang",
+        "zh": "行有恒堂"
+      },
+      {
+        "name": "KeZhai",
+        "zh": "愙斋 / 吴大澂"
+      },
+      {
+        "name": "TaoZhai",
+        "zh": "陶斋 / 端方"
+      },
+      {
+        "name": "ZiyiXuan",
+        "zh": "自怡轩"
+      }
+    ]
+  },
+  "statistics": {
+    "total_classes": 162,
+    "structural_classes": 10,
+    "facets": 5,
+    "faceted_nodes": 152,
+    "object_properties": 12,
+    "datatype_properties": 7,
+    "named_individuals": 63
+  }
+}

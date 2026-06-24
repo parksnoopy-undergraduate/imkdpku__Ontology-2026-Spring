@@ -1,0 +1,14 @@
+[provider]
+name = "openrouter"
+retry_max = 3
+retry_delay = 1
+
+[anthropic]
+model = "claude-sonnet-4-8"
+api_key = ""
+max_tokens = 8192
+
+[openrouter]
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+api_key = ""
+base_url = "https://openrouter.ai/api/v1"

@@ -1,0 +1,16 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local scratch/cache
+.cache/
+.venv/
+node_modules/
+
+# Logs
+*.log
+
+# Python leftovers, if local tools create them
+__pycache__/
+*.py[cod]

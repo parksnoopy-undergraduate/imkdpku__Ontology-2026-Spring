@@ -1,0 +1,2385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:base="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#"
+    xmlns="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#"
+    xml:base="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#">
+
+  <owl:Ontology rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#">
+    <owl:versionInfo>0.3</owl:versionInfo>
+    <rdfs:label xml:lang="en">Ming-Qing Court Ceramics Ontology</rdfs:label>
+    <rdfs:comment>Glaze/Clay/Shape/Motif/DecorationTechnique use rdfs:subClassOf taxonomy with OWL2 punning so they can also serve as relation values.</rdfs:comment>
+    <rdfs:seeAlso>《故宫博物院藏文物珍品大系·紫砂器》</rdfs:seeAlso>
+    <rdfs:seeAlso>《故宫博物院藏文物珍品大系·颜色釉》</rdfs:seeAlso>
+  </owl:Ontology>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact">
+    <rdfs:label xml:lang="zh">器物</rdfs:label>
+    <rdfs:label xml:lang="en">Artifact</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Maker">
+    <rdfs:label xml:lang="zh">制作主体</rdfs:label>
+    <rdfs:label xml:lang="en">Maker</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman">
+    <rdfs:label xml:lang="zh">工匠</rdfs:label>
+    <rdfs:label xml:lang="en">Craftsman</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Maker"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln">
+    <rdfs:label xml:lang="zh">窑口</rdfs:label>
+    <rdfs:label xml:lang="en">Kiln</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Maker"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Dynasty">
+    <rdfs:label xml:lang="zh">朝代</rdfs:label>
+    <rdfs:label xml:lang="en">Dynasty</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod">
+    <rdfs:label xml:lang="zh">年号</rdfs:label>
+    <rdfs:label xml:lang="en">ReignPeriod</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription">
+    <rdfs:label xml:lang="zh">款识</rdfs:label>
+    <rdfs:label xml:lang="en">Inscription</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Collection">
+    <rdfs:label xml:lang="zh">收藏来源</rdfs:label>
+    <rdfs:label xml:lang="en">Collection</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Material">
+    <rdfs:label xml:lang="zh">材质</rdfs:label>
+    <rdfs:label xml:lang="en">Material</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio">
+    <rdfs:label xml:lang="zh">堂号 / 斋名</rdfs:label>
+    <rdfs:label xml:lang="en">Studio</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Maker"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze">
+    <rdfs:label xml:lang="zh">釉色</rdfs:label>
+    <rdfs:label xml:lang="en">Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Material"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JihongGlaze">
+    <rdfs:label xml:lang="zh">霁红 / 祭红</rdfs:label>
+    <rdfs:label xml:lang="en">Jihong / Sacrificial Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JihongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">霁红 / 祭红</rdfs:label>
+    <rdfs:label xml:lang="en">Jihong / Sacrificial Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LangyaoHongGlaze">
+    <rdfs:label xml:lang="zh">郎窑红 / 郎红</rdfs:label>
+    <rdfs:label xml:lang="en">Langyao Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LangyaoHongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">郎窑红 / 郎红</rdfs:label>
+    <rdfs:label xml:lang="en">Langyao Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiangdouHongGlaze">
+    <rdfs:label xml:lang="zh">豇豆红</rdfs:label>
+    <rdfs:label xml:lang="en">Peachbloom</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiangdouHongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">豇豆红</rdfs:label>
+    <rdfs:label xml:lang="en">Peachbloom</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FanHongGlaze">
+    <rdfs:label xml:lang="zh">矾红 / 铁红</rdfs:label>
+    <rdfs:label xml:lang="en">Iron Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FanHongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">矾红 / 铁红</rdfs:label>
+    <rdfs:label xml:lang="en">Iron Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YanzhiHongGlaze">
+    <rdfs:label xml:lang="zh">胭脂红 / 胭脂水</rdfs:label>
+    <rdfs:label xml:lang="en">Ruby / Carmine Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YanzhiHongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">胭脂红 / 胭脂水</rdfs:label>
+    <rdfs:label xml:lang="en">Ruby / Carmine Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JilanGlaze">
+    <rdfs:label xml:lang="zh">霁蓝 / 祭蓝 / 霁青 / 宝石蓝 / 积蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Sacrificial Blue</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JilanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">霁蓝 / 祭蓝 / 霁青 / 宝石蓝 / 积蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Sacrificial Blue</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SalanGlaze">
+    <rdfs:label xml:lang="zh">洒蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Snowflake Blue</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SalanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">洒蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Snowflake Blue</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianlanGlaze">
+    <rdfs:label xml:lang="zh">天蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Sky Blue</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianlanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">天蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Sky Blue</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaoHuangGlaze">
+    <rdfs:label xml:lang="zh">娇黄 / 浇黄</rdfs:label>
+    <rdfs:label xml:lang="en">Tender Yellow</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaoHuangGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">娇黄 / 浇黄</rdfs:label>
+    <rdfs:label xml:lang="en">Tender Yellow</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#KongqueLvGlaze">
+    <rdfs:label xml:lang="zh">孔雀绿</rdfs:label>
+    <rdfs:label xml:lang="en">Peacock Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#KongqueLvGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">孔雀绿</rdfs:label>
+    <rdfs:label xml:lang="en">Peacock Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#QiepiZiGlaze">
+    <rdfs:label xml:lang="zh">茄皮紫</rdfs:label>
+    <rdfs:label xml:lang="en">Aubergine Purple</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#QiepiZiGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">茄皮紫</rdfs:label>
+    <rdfs:label xml:lang="en">Aubergine Purple</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaiGlaze">
+    <rdfs:label xml:lang="zh">白釉</rdfs:label>
+    <rdfs:label xml:lang="en">White Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaiGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">白釉</rdfs:label>
+    <rdfs:label xml:lang="en">White Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianbaiGlaze">
+    <rdfs:label xml:lang="zh">甜白</rdfs:label>
+    <rdfs:label xml:lang="en">Sweet White</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianbaiGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">甜白</rdfs:label>
+    <rdfs:label xml:lang="en">Sweet White</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FenqingGlaze">
+    <rdfs:label xml:lang="zh">粉青</rdfs:label>
+    <rdfs:label xml:lang="en">Pale Celadon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FenqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">粉青</rdfs:label>
+    <rdfs:label xml:lang="en">Pale Celadon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DongqingGlaze">
+    <rdfs:label xml:lang="zh">东青</rdfs:label>
+    <rdfs:label xml:lang="en">Dongqing Celadon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DongqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">东青</rdfs:label>
+    <rdfs:label xml:lang="en">Dongqing Celadon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DouqingGlaze">
+    <rdfs:label xml:lang="zh">豆青</rdfs:label>
+    <rdfs:label xml:lang="en">Bean Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DouqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">豆青</rdfs:label>
+    <rdfs:label xml:lang="en">Bean Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#WujinGlaze">
+    <rdfs:label xml:lang="zh">乌金</rdfs:label>
+    <rdfs:label xml:lang="en">Mirror Black</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#WujinGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">乌金</rdfs:label>
+    <rdfs:label xml:lang="en">Mirror Black</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YaobianGlaze">
+    <rdfs:label xml:lang="zh">窑变釉</rdfs:label>
+    <rdfs:label xml:lang="en">Flambe / Transmutation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YaobianGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">窑变釉</rdfs:label>
+    <rdfs:label xml:lang="en">Flambe / Transmutation</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LujunGlaze">
+    <rdfs:label xml:lang="zh">炉钧釉</rdfs:label>
+    <rdfs:label xml:lang="en">Lujun</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LujunGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">炉钧釉</rdfs:label>
+    <rdfs:label xml:lang="en">Lujun</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChangguanGlaze">
+    <rdfs:label xml:lang="zh">厂官釉 / 鳝鱼黄 / 蛇皮绿 / 黄斑点</rdfs:label>
+    <rdfs:label xml:lang="en">Changguan (Tea-dust)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChangguanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">厂官釉 / 鳝鱼黄 / 蛇皮绿 / 黄斑点</rdfs:label>
+    <rdfs:label xml:lang="en">Changguan (Tea-dust)</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TonghongGlaze">
+    <rdfs:label xml:lang="zh">铜红釉</rdfs:label>
+    <rdfs:label xml:lang="en">Copper Red Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TonghongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">铜红釉</rdfs:label>
+    <rdfs:label xml:lang="en">Copper Red Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XianhongGlaze">
+    <rdfs:label xml:lang="zh">鲜红 / 永乐鲜红</rdfs:label>
+    <rdfs:label xml:lang="en">Fresh Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XianhongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">鲜红 / 永乐鲜红</rdfs:label>
+    <rdfs:label xml:lang="en">Fresh Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanhuHongGlaze">
+    <rdfs:label xml:lang="zh">珊瑚红</rdfs:label>
+    <rdfs:label xml:lang="en">Coral Red</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanhuHongGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">珊瑚红</rdfs:label>
+    <rdfs:label xml:lang="en">Coral Red</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DanHuangGlaze">
+    <rdfs:label xml:lang="zh">淡黄 / 柠檬黄</rdfs:label>
+    <rdfs:label xml:lang="en">Light Yellow</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DanHuangGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">淡黄 / 柠檬黄</rdfs:label>
+    <rdfs:label xml:lang="en">Light Yellow</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MiHuangGlaze">
+    <rdfs:label xml:lang="zh">米黄</rdfs:label>
+    <rdfs:label xml:lang="en">Millet Yellow</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MiHuangGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">米黄</rdfs:label>
+    <rdfs:label xml:lang="en">Millet Yellow</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuiqingGlaze">
+    <rdfs:label xml:lang="zh">回青</rdfs:label>
+    <rdfs:label xml:lang="en">Huiqing Blue</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuiqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">回青</rdfs:label>
+    <rdfs:label xml:lang="en">Huiqing Blue</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DehuaBaiGlaze">
+    <rdfs:label xml:lang="zh">德化白</rdfs:label>
+    <rdfs:label xml:lang="en">Dehua White</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DehuaBaiGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">德化白</rdfs:label>
+    <rdfs:label xml:lang="en">Dehua White</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShufuGlaze">
+    <rdfs:label xml:lang="zh">枢府釉 / 卵白</rdfs:label>
+    <rdfs:label xml:lang="en">Shufu Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShufuGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">枢府釉 / 卵白</rdfs:label>
+    <rdfs:label xml:lang="en">Shufu Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChayemoGlaze">
+    <rdfs:label xml:lang="zh">茶叶末</rdfs:label>
+    <rdfs:label xml:lang="en">Tea-dust Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChayemoGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">茶叶末</rdfs:label>
+    <rdfs:label xml:lang="en">Tea-dust Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#CuiqingGlaze">
+    <rdfs:label xml:lang="zh">翠青</rdfs:label>
+    <rdfs:label xml:lang="en">Cuiqing Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#CuiqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">翠青</rdfs:label>
+    <rdfs:label xml:lang="en">Cuiqing Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#PingguoqingGlaze">
+    <rdfs:label xml:lang="zh">苹果青</rdfs:label>
+    <rdfs:label xml:lang="en">Apple Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#PingguoqingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">苹果青</rdfs:label>
+    <rdfs:label xml:lang="en">Apple Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuapiLvGlaze">
+    <rdfs:label xml:lang="zh">瓜皮绿</rdfs:label>
+    <rdfs:label xml:lang="en">Melon Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuapiLvGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">瓜皮绿</rdfs:label>
+    <rdfs:label xml:lang="en">Melon Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SongshiLvGlaze">
+    <rdfs:label xml:lang="zh">松石绿</rdfs:label>
+    <rdfs:label xml:lang="en">Turquoise Green</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SongshiLvGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">松石绿</rdfs:label>
+    <rdfs:label xml:lang="en">Turquoise Green</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiangGlaze">
+    <rdfs:label xml:lang="zh">酱釉</rdfs:label>
+    <rdfs:label xml:lang="en">Soy-brown Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiangGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">酱釉</rdfs:label>
+    <rdfs:label xml:lang="en">Soy-brown Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangRuGlaze">
+    <rdfs:label xml:lang="zh">仿汝釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ru Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangRuGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿汝釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ru Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangGeGlaze">
+    <rdfs:label xml:lang="zh">仿哥釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ge Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangGeGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿哥釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ge Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangGuanGlaze">
+    <rdfs:label xml:lang="zh">仿官釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Guan Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangGuanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿官釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Guan Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangJunGlaze">
+    <rdfs:label xml:lang="zh">仿钧釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Jun Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangJunGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿钧釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Jun Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangDingGlaze">
+    <rdfs:label xml:lang="zh">仿定釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ding Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangDingGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿定釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ding Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangLongquanGlaze">
+    <rdfs:label xml:lang="zh">仿龙泉釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Longquan Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangLongquanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿龙泉釉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Longquan Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TiexiuhuaGlaze">
+    <rdfs:label xml:lang="zh">铁锈花</rdfs:label>
+    <rdfs:label xml:lang="en">Rust-colored Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TiexiuhuaGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">铁锈花</rdfs:label>
+    <rdfs:label xml:lang="en">Rust-colored Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangguyuGlaze">
+    <rdfs:label xml:lang="zh">仿古玉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ancient Jade</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangguyuGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿古玉</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Ancient Jade</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#QingjinLanGlaze">
+    <rdfs:label xml:lang="zh">青金蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Lapis Lazuli Blue</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#QingjinLanGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">青金蓝</rdfs:label>
+    <rdfs:label xml:lang="en">Lapis Lazuli Blue</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YijunGlaze">
+    <rdfs:label xml:lang="zh">仿宜兴釉 / 宜钧</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Yixing Glaze</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YijunGlaze">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">仿宜兴釉 / 宜钧</rdfs:label>
+    <rdfs:label xml:lang="en">Imitation Yixing Glaze</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay">
+    <rdfs:label xml:lang="zh">泥料</rdfs:label>
+    <rdfs:label xml:lang="en">Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Material"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zini">
+    <rdfs:label xml:lang="zh">紫泥</rdfs:label>
+    <rdfs:label xml:lang="en">Purple Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zini">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">紫泥</rdfs:label>
+    <rdfs:label xml:lang="en">Purple Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zhuni">
+    <rdfs:label xml:lang="zh">朱泥</rdfs:label>
+    <rdfs:label xml:lang="en">Vermilion Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zhuni">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">朱泥</rdfs:label>
+    <rdfs:label xml:lang="en">Vermilion Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Duanni">
+    <rdfs:label xml:lang="zh">段泥 / 团泥</rdfs:label>
+    <rdfs:label xml:lang="en">Duan Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Duanni">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">段泥 / 团泥</rdfs:label>
+    <rdfs:label xml:lang="en">Duan Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BenshanLvni">
+    <rdfs:label xml:lang="zh">本山绿泥</rdfs:label>
+    <rdfs:label xml:lang="en">Benshan Green Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BenshanLvni">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">本山绿泥</rdfs:label>
+    <rdfs:label xml:lang="en">Benshan Green Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Songhuani">
+    <rdfs:label xml:lang="zh">松花泥</rdfs:label>
+    <rdfs:label xml:lang="en">Songhua Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Songhuani">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">松花泥</rdfs:label>
+    <rdfs:label xml:lang="en">Songhua Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Lipisha">
+    <rdfs:label xml:lang="zh">梨皮砂</rdfs:label>
+    <rdfs:label xml:lang="en">Pear-skin Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Lipisha">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">梨皮砂</rdfs:label>
+    <rdfs:label xml:lang="en">Pear-skin Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huishupi">
+    <rdfs:label xml:lang="zh">灰鼠皮</rdfs:label>
+    <rdfs:label xml:lang="en">Huishupi Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huishupi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">灰鼠皮</rdfs:label>
+    <rdfs:label xml:lang="en">Huishupi Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Baini">
+    <rdfs:label xml:lang="zh">白泥</rdfs:label>
+    <rdfs:label xml:lang="en">White Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Baini">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">白泥</rdfs:label>
+    <rdfs:label xml:lang="en">White Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Wuni">
+    <rdfs:label xml:lang="zh">乌泥</rdfs:label>
+    <rdfs:label xml:lang="en">Black Clay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Wuni">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">乌泥</rdfs:label>
+    <rdfs:label xml:lang="en">Black Clay</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape">
+    <rdfs:label xml:lang="zh">器形</rdfs:label>
+    <rdfs:label xml:lang="en">Shape</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Meiping">
+    <rdfs:label xml:lang="zh">梅瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Meiping</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Meiping">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">梅瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Meiping</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuhuchunPing">
+    <rdfs:label xml:lang="zh">玉壶春瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Yuhuchun Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuhuchunPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">玉壶春瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Yuhuchun Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SuantouPing">
+    <rdfs:label xml:lang="zh">蒜头瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Garlic-head Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SuantouPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">蒜头瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Garlic-head Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TiliangHu">
+    <rdfs:label xml:lang="zh">提梁壶</rdfs:label>
+    <rdfs:label xml:lang="en">Loop-handle Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TiliangHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">提梁壶</rdfs:label>
+    <rdfs:label xml:lang="en">Loop-handle Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SengmaoHu">
+    <rdfs:label xml:lang="zh">僧帽壶</rdfs:label>
+    <rdfs:label xml:lang="en">Monk's-cap Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SengmaoHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">僧帽壶</rdfs:label>
+    <rdfs:label xml:lang="en">Monk's-cap Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Wan">
+    <rdfs:label xml:lang="zh">碗</rdfs:label>
+    <rdfs:label xml:lang="en">Bowl</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Wan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">碗</rdfs:label>
+    <rdfs:label xml:lang="en">Bowl</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaozuWan">
+    <rdfs:label xml:lang="zh">高足碗</rdfs:label>
+    <rdfs:label xml:lang="en">Stem Bowl</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaozuWan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">高足碗</rdfs:label>
+    <rdfs:label xml:lang="en">Stem Bowl</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Pan">
+    <rdfs:label xml:lang="zh">盘</rdfs:label>
+    <rdfs:label xml:lang="en">Plate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Pan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">盘</rdfs:label>
+    <rdfs:label xml:lang="en">Plate</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zun">
+    <rdfs:label xml:lang="zh">尊</rdfs:label>
+    <rdfs:label xml:lang="en">Zun</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zun">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">尊</rdfs:label>
+    <rdfs:label xml:lang="en">Zun</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaibaiZun">
+    <rdfs:label xml:lang="zh">太白尊</rdfs:label>
+    <rdfs:label xml:lang="en">Taibai Zun</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaibaiZun">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">太白尊</rdfs:label>
+    <rdfs:label xml:lang="en">Taibai Zun</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DenglongZun">
+    <rdfs:label xml:lang="zh">灯笼尊</rdfs:label>
+    <rdfs:label xml:lang="en">Lantern Zun</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DenglongZun">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">灯笼尊</rdfs:label>
+    <rdfs:label xml:lang="en">Lantern Zun</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Lu">
+    <rdfs:label xml:lang="zh">炉</rdfs:label>
+    <rdfs:label xml:lang="en">Censer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Lu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">炉</rdfs:label>
+    <rdfs:label xml:lang="en">Censer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bitong">
+    <rdfs:label xml:lang="zh">笔筒</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bitong">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">笔筒</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Xi">
+    <rdfs:label xml:lang="zh">洗</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Washer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Xi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">洗</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Washer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Gu">
+    <rdfs:label xml:lang="zh">觚 / 花觚</rdfs:label>
+    <rdfs:label xml:lang="en">Gu Beaker</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Gu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">觚 / 花觚</rdfs:label>
+    <rdfs:label xml:lang="en">Gu Beaker</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DanshiPing">
+    <rdfs:label xml:lang="zh">胆式瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Gall-bladder Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DanshiPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">胆式瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Gall-bladder Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChuandaiPing">
+    <rdfs:label xml:lang="zh">穿带瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Strap-ring Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChuandaiPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">穿带瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Strap-ring Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianqiuPing">
+    <rdfs:label xml:lang="zh">天球瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Tianqiu Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TianqiuPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">天球瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Tianqiu Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuanyinPing">
+    <rdfs:label xml:lang="zh">观音瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Guanyin Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuanyinPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">观音瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Guanyin Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuluPing">
+    <rdfs:label xml:lang="zh">葫芦瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Gourd Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuluPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">葫芦瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Gourd Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoPing">
+    <rdfs:label xml:lang="zh">套瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Nested Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">套瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Nested Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaotaiPing">
+    <rdfs:label xml:lang="zh">交泰瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Interlocking Vase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaotaiPing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">交泰瓶</rdfs:label>
+    <rdfs:label xml:lang="en">Interlocking Vase</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaozuBei">
+    <rdfs:label xml:lang="zh">高足杯</rdfs:label>
+    <rdfs:label xml:lang="en">Stem Cup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaozuBei">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">高足杯</rdfs:label>
+    <rdfs:label xml:lang="en">Stem Cup</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bei">
+    <rdfs:label xml:lang="zh">杯</rdfs:label>
+    <rdfs:label xml:lang="en">Cup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bei">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">杯</rdfs:label>
+    <rdfs:label xml:lang="en">Cup</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Die">
+    <rdfs:label xml:lang="zh">碟</rdfs:label>
+    <rdfs:label xml:lang="en">Small Dish</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Die">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">碟</rdfs:label>
+    <rdfs:label xml:lang="en">Small Dish</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Guan">
+    <rdfs:label xml:lang="zh">罐</rdfs:label>
+    <rdfs:label xml:lang="en">Jar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Guan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">罐</rdfs:label>
+    <rdfs:label xml:lang="en">Jar</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GudingGuan">
+    <rdfs:label xml:lang="zh">鼓钉罐</rdfs:label>
+    <rdfs:label xml:lang="en">Drum-nail Jar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GudingGuan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">鼓钉罐</rdfs:label>
+    <rdfs:label xml:lang="en">Drum-nail Jar</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaiGuan">
+    <rdfs:label xml:lang="zh">盖罐</rdfs:label>
+    <rdfs:label xml:lang="en">Covered Jar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaiGuan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">盖罐</rdfs:label>
+    <rdfs:label xml:lang="en">Covered Jar</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SanzuLu">
+    <rdfs:label xml:lang="zh">三足炉</rdfs:label>
+    <rdfs:label xml:lang="en">Tripod Censer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#SanzuLu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">三足炉</rdfs:label>
+    <rdfs:label xml:lang="en">Tripod Censer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShuangerLu">
+    <rdfs:label xml:lang="zh">双耳炉 / 双兽耳炉</rdfs:label>
+    <rdfs:label xml:lang="en">Double-eared Censer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShuangerLu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">双耳炉 / 双兽耳炉</rdfs:label>
+    <rdfs:label xml:lang="en">Double-eared Censer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bishan">
+    <rdfs:label xml:lang="zh">笔山</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Mountain</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Bishan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">笔山</rdfs:label>
+    <rdfs:label xml:lang="en">Brush Mountain</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yan">
+    <rdfs:label xml:lang="zh">砚</rdfs:label>
+    <rdfs:label xml:lang="en">Inkstone</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">砚</rdfs:label>
+    <rdfs:label xml:lang="en">Inkstone</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shuiyu">
+    <rdfs:label xml:lang="zh">水盂 / 水丞</rdfs:label>
+    <rdfs:label xml:lang="en">Water Coupe</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shuiyu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">水盂 / 水丞</rdfs:label>
+    <rdfs:label xml:lang="en">Water Coupe</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huacha">
+    <rdfs:label xml:lang="zh">花插</rdfs:label>
+    <rdfs:label xml:lang="en">Flower Holder</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huacha">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">花插</rdfs:label>
+    <rdfs:label xml:lang="en">Flower Holder</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huajiao">
+    <rdfs:label xml:lang="zh">花浇</rdfs:label>
+    <rdfs:label xml:lang="en">Watering Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huajiao">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">花浇</rdfs:label>
+    <rdfs:label xml:lang="en">Watering Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Hu">
+    <rdfs:label xml:lang="zh">茶壶 / 壶</rdfs:label>
+    <rdfs:label xml:lang="en">Teapot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Hu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">茶壶 / 壶</rdfs:label>
+    <rdfs:label xml:lang="en">Teapot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZhiHu">
+    <rdfs:label xml:lang="zh">执壶</rdfs:label>
+    <rdfs:label xml:lang="en">Ewer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZhiHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">执壶</rdfs:label>
+    <rdfs:label xml:lang="en">Ewer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DuanbaHu">
+    <rdfs:label xml:lang="zh">端把壶</rdfs:label>
+    <rdfs:label xml:lang="en">Straight-handle Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DuanbaHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">端把壶</rdfs:label>
+    <rdfs:label xml:lang="en">Straight-handle Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BianHu">
+    <rdfs:label xml:lang="zh">扁壶 / 扁圆壶</rdfs:label>
+    <rdfs:label xml:lang="en">Flat Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BianHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">扁壶 / 扁圆壶</rdfs:label>
+    <rdfs:label xml:lang="en">Flat Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuanHu">
+    <rdfs:label xml:lang="zh">圆壶</rdfs:label>
+    <rdfs:label xml:lang="en">Round Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuanHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">圆壶</rdfs:label>
+    <rdfs:label xml:lang="en">Round Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangHu">
+    <rdfs:label xml:lang="zh">方壶 / 四方壶</rdfs:label>
+    <rdfs:label xml:lang="en">Square Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FangHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">方壶 / 四方壶</rdfs:label>
+    <rdfs:label xml:lang="en">Square Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LiufangHu">
+    <rdfs:label xml:lang="zh">六方壶</rdfs:label>
+    <rdfs:label xml:lang="en">Hexagonal Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LiufangHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">六方壶</rdfs:label>
+    <rdfs:label xml:lang="en">Hexagonal Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuashiHu">
+    <rdfs:label xml:lang="zh">瓜式壶</rdfs:label>
+    <rdfs:label xml:lang="en">Melon-shaped Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuashiHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">瓜式壶</rdfs:label>
+    <rdfs:label xml:lang="en">Melon-shaped Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FudoushiHu">
+    <rdfs:label xml:lang="zh">覆斗式壶</rdfs:label>
+    <rdfs:label xml:lang="en">Pyramidal Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FudoushiHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">覆斗式壶</rdfs:label>
+    <rdfs:label xml:lang="en">Pyramidal Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JinglanHu">
+    <rdfs:label xml:lang="zh">井栏壶</rdfs:label>
+    <rdfs:label xml:lang="en">Well-fence Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JinglanHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">井栏壶</rdfs:label>
+    <rdfs:label xml:lang="en">Well-fence Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaoJinglanHu">
+    <rdfs:label xml:lang="zh">高井栏壶</rdfs:label>
+    <rdfs:label xml:lang="en">High Well-fence Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaoJinglanHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">高井栏壶</rdfs:label>
+    <rdfs:label xml:lang="en">High Well-fence Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RuzuHu">
+    <rdfs:label xml:lang="zh">乳足壶</rdfs:label>
+    <rdfs:label xml:lang="en">Three-breast-legged Pot</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RuzuHu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">乳足壶</rdfs:label>
+    <rdfs:label xml:lang="en">Three-breast-legged Pot</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoshiShuiZhu">
+    <rdfs:label xml:lang="zh">桃式水注</rdfs:label>
+    <rdfs:label xml:lang="en">Peach-shaped Ewer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoshiShuiZhu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">桃式水注</rdfs:label>
+    <rdfs:label xml:lang="en">Peach-shaped Ewer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChayeGuan">
+    <rdfs:label xml:lang="zh">茶叶罐</rdfs:label>
+    <rdfs:label xml:lang="en">Tea Caddy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChayeGuan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">茶叶罐</rdfs:label>
+    <rdfs:label xml:lang="en">Tea Caddy</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaiWan">
+    <rdfs:label xml:lang="zh">茶碗 / 盖碗</rdfs:label>
+    <rdfs:label xml:lang="en">Covered Cup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GaiWan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">茶碗 / 盖碗</rdfs:label>
+    <rdfs:label xml:lang="en">Covered Cup</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif">
+    <rdfs:label xml:lang="zh">纹饰</rdfs:label>
+    <rdfs:label xml:lang="en">Motif</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YunlongMotif">
+    <rdfs:label xml:lang="zh">云龙纹</rdfs:label>
+    <rdfs:label xml:lang="en">Cloud-Dragon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YunlongMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">云龙纹</rdfs:label>
+    <rdfs:label xml:lang="en">Cloud-Dragon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FengchuanhuaMotif">
+    <rdfs:label xml:lang="zh">凤穿花</rdfs:label>
+    <rdfs:label xml:lang="en">Phoenix-through-Flowers</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FengchuanhuaMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">凤穿花</rdfs:label>
+    <rdfs:label xml:lang="en">Phoenix-through-Flowers</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuzaoMotif">
+    <rdfs:label xml:lang="zh">鱼藻 / 鱼莲</rdfs:label>
+    <rdfs:label xml:lang="en">Fish-and-Waterweed</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuzaoMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">鱼藻 / 鱼莲</rdfs:label>
+    <rdfs:label xml:lang="en">Fish-and-Waterweed</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChanzhilianMotif">
+    <rdfs:label xml:lang="zh">缠枝莲</rdfs:label>
+    <rdfs:label xml:lang="en">Scrolling Lotus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChanzhilianMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">缠枝莲</rdfs:label>
+    <rdfs:label xml:lang="en">Scrolling Lotus</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZhezhilianMotif">
+    <rdfs:label xml:lang="zh">折枝莲</rdfs:label>
+    <rdfs:label xml:lang="en">Broken-branch Lotus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZhezhilianMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">折枝莲</rdfs:label>
+    <rdfs:label xml:lang="en">Broken-branch Lotus</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaoyeMotif">
+    <rdfs:label xml:lang="zh">蕉叶</rdfs:label>
+    <rdfs:label xml:lang="en">Banana-leaf</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiaoyeMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">蕉叶</rdfs:label>
+    <rdfs:label xml:lang="en">Banana-leaf</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HaishuiMotif">
+    <rdfs:label xml:lang="zh">海水</rdfs:label>
+    <rdfs:label xml:lang="en">Sea-wave</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HaishuiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">海水</rdfs:label>
+    <rdfs:label xml:lang="en">Sea-wave</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LongMotif">
+    <rdfs:label xml:lang="zh">龙纹</rdfs:label>
+    <rdfs:label xml:lang="en">Dragon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LongMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">龙纹</rdfs:label>
+    <rdfs:label xml:lang="en">Dragon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FengMotif">
+    <rdfs:label xml:lang="zh">凤纹</rdfs:label>
+    <rdfs:label xml:lang="en">Phoenix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FengMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">凤纹</rdfs:label>
+    <rdfs:label xml:lang="en">Phoenix</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TuanfengMotif">
+    <rdfs:label xml:lang="zh">团凤</rdfs:label>
+    <rdfs:label xml:lang="en">Medallion Phoenix</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TuanfengMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">团凤</rdfs:label>
+    <rdfs:label xml:lang="en">Medallion Phoenix</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TuanlongMotif">
+    <rdfs:label xml:lang="zh">团龙</rdfs:label>
+    <rdfs:label xml:lang="en">Medallion Dragon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TuanlongMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">团龙</rdfs:label>
+    <rdfs:label xml:lang="en">Medallion Dragon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#KuilongMotif">
+    <rdfs:label xml:lang="zh">夔龙 / 夔纹</rdfs:label>
+    <rdfs:label xml:lang="en">Kuilong Dragon</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#KuilongMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">夔龙 / 夔纹</rdfs:label>
+    <rdfs:label xml:lang="en">Kuilong Dragon</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BianfuMotif">
+    <rdfs:label xml:lang="zh">蝙蝠</rdfs:label>
+    <rdfs:label xml:lang="en">Bat</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BianfuMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">蝙蝠</rdfs:label>
+    <rdfs:label xml:lang="en">Bat</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#NiuMotif">
+    <rdfs:label xml:lang="zh">牛纹</rdfs:label>
+    <rdfs:label xml:lang="en">Ox</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#NiuMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">牛纹</rdfs:label>
+    <rdfs:label xml:lang="en">Ox</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiMotif">
+    <rdfs:label xml:lang="zh">鸡纹</rdfs:label>
+    <rdfs:label xml:lang="en">Rooster</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">鸡纹</rdfs:label>
+    <rdfs:label xml:lang="en">Rooster</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LuMotif">
+    <rdfs:label xml:lang="zh">鹿纹</rdfs:label>
+    <rdfs:label xml:lang="en">Deer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LuMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">鹿纹</rdfs:label>
+    <rdfs:label xml:lang="en">Deer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RenwuMotif">
+    <rdfs:label xml:lang="zh">人物</rdfs:label>
+    <rdfs:label xml:lang="en">Figure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RenwuMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">人物</rdfs:label>
+    <rdfs:label xml:lang="en">Figure</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LianbanMotif">
+    <rdfs:label xml:lang="zh">莲瓣</rdfs:label>
+    <rdfs:label xml:lang="en">Lotus Petal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LianbanMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">莲瓣</rdfs:label>
+    <rdfs:label xml:lang="en">Lotus Petal</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MudanMotif">
+    <rdfs:label xml:lang="zh">牡丹</rdfs:label>
+    <rdfs:label xml:lang="en">Peony</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MudanMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">牡丹</rdfs:label>
+    <rdfs:label xml:lang="en">Peony</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JuhuaMotif">
+    <rdfs:label xml:lang="zh">菊花</rdfs:label>
+    <rdfs:label xml:lang="en">Chrysanthemum</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JuhuaMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">菊花</rdfs:label>
+    <rdfs:label xml:lang="en">Chrysanthemum</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MeihuaMotif">
+    <rdfs:label xml:lang="zh">梅花</rdfs:label>
+    <rdfs:label xml:lang="en">Plum Blossom</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#MeihuaMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">梅花</rdfs:label>
+    <rdfs:label xml:lang="en">Plum Blossom</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoMotif">
+    <rdfs:label xml:lang="zh">桃</rdfs:label>
+    <rdfs:label xml:lang="en">Peach</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">桃</rdfs:label>
+    <rdfs:label xml:lang="en">Peach</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuaniaoMotif">
+    <rdfs:label xml:lang="zh">花鸟</rdfs:label>
+    <rdfs:label xml:lang="en">Flower-and-Bird</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuaniaoMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">花鸟</rdfs:label>
+    <rdfs:label xml:lang="en">Flower-and-Bird</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuahuiMotif">
+    <rdfs:label xml:lang="zh">花卉 / 花草</rdfs:label>
+    <rdfs:label xml:lang="en">Floral Motif</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuahuiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">花卉 / 花草</rdfs:label>
+    <rdfs:label xml:lang="en">Floral Motif</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShidiMotif">
+    <rdfs:label xml:lang="zh">柿蒂纹</rdfs:label>
+    <rdfs:label xml:lang="en">Persimmon calyx</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShidiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">柿蒂纹</rdfs:label>
+    <rdfs:label xml:lang="en">Persimmon calyx</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanshuiMotif">
+    <rdfs:label xml:lang="zh">山水</rdfs:label>
+    <rdfs:label xml:lang="en">Landscape</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanshuiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">山水</rdfs:label>
+    <rdfs:label xml:lang="en">Landscape</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanshiMotif">
+    <rdfs:label xml:lang="zh">山石</rdfs:label>
+    <rdfs:label xml:lang="en">Rockery</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShanshiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">山石</rdfs:label>
+    <rdfs:label xml:lang="en">Rockery</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShumuMotif">
+    <rdfs:label xml:lang="zh">树木</rdfs:label>
+    <rdfs:label xml:lang="en">Tree</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShumuMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">树木</rdfs:label>
+    <rdfs:label xml:lang="en">Tree</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RuyiMotif">
+    <rdfs:label xml:lang="zh">如意头 / 如意纹</rdfs:label>
+    <rdfs:label xml:lang="en">Ruyi Scepter</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RuyiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">如意头 / 如意纹</rdfs:label>
+    <rdfs:label xml:lang="en">Ruyi Scepter</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuiMotif">
+    <rdfs:label xml:lang="zh">回纹</rdfs:label>
+    <rdfs:label xml:lang="en">Fret Motif</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuiMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">回纹</rdfs:label>
+    <rdfs:label xml:lang="en">Fret Motif</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JihouMotif">
+    <rdfs:label xml:lang="zh">几何</rdfs:label>
+    <rdfs:label xml:lang="en">Geometric</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JihouMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">几何</rdfs:label>
+    <rdfs:label xml:lang="en">Geometric</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XianMotif">
+    <rdfs:label xml:lang="zh">弦纹</rdfs:label>
+    <rdfs:label xml:lang="en">Bow-string line</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XianMotif">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">弦纹</rdfs:label>
+    <rdfs:label xml:lang="en">Bow-string line</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique">
+    <rdfs:label xml:lang="zh">装饰技法</rdfs:label>
+    <rdfs:label xml:lang="en">DecorationTechnique</rdfs:label>
+  </owl:Class>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kehua">
+    <rdfs:label xml:lang="zh">刻花 / 镑刻</rdfs:label>
+    <rdfs:label xml:lang="en">Incising</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kehua">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">刻花 / 镑刻</rdfs:label>
+    <rdfs:label xml:lang="en">Incising</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yinhua">
+    <rdfs:label xml:lang="zh">印花 / 刻印</rdfs:label>
+    <rdfs:label xml:lang="en">Molded Relief</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yinhua">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">印花 / 刻印</rdfs:label>
+    <rdfs:label xml:lang="en">Molded Relief</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Anhua">
+    <rdfs:label xml:lang="zh">暗花 / 暗刻 / 暗印</rdfs:label>
+    <rdfs:label xml:lang="en">Hidden Decoration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Anhua">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">暗花 / 暗刻 / 暗印</rdfs:label>
+    <rdfs:label xml:lang="en">Hidden Decoration</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Tudiao">
+    <rdfs:label xml:lang="zh">凸花 / 凸雕 / 浮雕</rdfs:label>
+    <rdfs:label xml:lang="en">Relief Carving</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Tudiao">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">凸花 / 凸雕 / 浮雕</rdfs:label>
+    <rdfs:label xml:lang="en">Relief Carving</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Duihui">
+    <rdfs:label xml:lang="zh">堆绘 / 彩泥堆绘</rdfs:label>
+    <rdfs:label xml:lang="en">Slip-trailing</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Duihui">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">堆绘 / 彩泥堆绘</rdfs:label>
+    <rdfs:label xml:lang="en">Slip-trailing</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Miaojin">
+    <rdfs:label xml:lang="zh">描金</rdfs:label>
+    <rdfs:label xml:lang="en">Gilding</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Miaojin">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">描金</rdfs:label>
+    <rdfs:label xml:lang="en">Gilding</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuaFalang">
+    <rdfs:label xml:lang="zh">画珐琅 / 珐琅彩</rdfs:label>
+    <rdfs:label xml:lang="en">Painted Enamel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuaFalang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">画珐琅 / 珐琅彩</rdfs:label>
+    <rdfs:label xml:lang="en">Painted Enamel</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Diaoqi">
+    <rdfs:label xml:lang="zh">雕漆</rdfs:label>
+    <rdfs:label xml:lang="en">Carved Lacquer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Diaoqi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">雕漆</rdfs:label>
+    <rdfs:label xml:lang="en">Carved Lacquer</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoYin">
+    <rdfs:label xml:lang="zh">包银</rdfs:label>
+    <rdfs:label xml:lang="en">Silver Mounting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoYin">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">包银</rdfs:label>
+    <rdfs:label xml:lang="en">Silver Mounting</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoXi">
+    <rdfs:label xml:lang="zh">包锡</rdfs:label>
+    <rdfs:label xml:lang="en">Pewter Mounting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoXi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">包锡</rdfs:label>
+    <rdfs:label xml:lang="en">Pewter Mounting</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Loukong">
+    <rdfs:label xml:lang="zh">镂空</rdfs:label>
+    <rdfs:label xml:lang="en">Openwork</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Loukong">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">镂空</rdfs:label>
+    <rdfs:label xml:lang="en">Openwork</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoQi">
+    <rdfs:label xml:lang="zh">包漆</rdfs:label>
+    <rdfs:label xml:lang="en">Lacquer Mounting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaoQi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">包漆</rdfs:label>
+    <rdfs:label xml:lang="en">Lacquer Mounting</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huahua">
+    <rdfs:label xml:lang="zh">划花</rdfs:label>
+    <rdfs:label xml:lang="en">Incised floral decoration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Huahua">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">划花</rdfs:label>
+    <rdfs:label xml:lang="en">Incised floral decoration</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Moyin">
+    <rdfs:label xml:lang="zh">模印</rdfs:label>
+    <rdfs:label xml:lang="en">Molded impression</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Moyin">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">模印</rdfs:label>
+    <rdfs:label xml:lang="en">Molded impression</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yinke">
+    <rdfs:label xml:lang="zh">阴刻</rdfs:label>
+    <rdfs:label xml:lang="en">Intaglio Carving</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yinke">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">阴刻</rdfs:label>
+    <rdfs:label xml:lang="en">Intaglio Carving</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:Class rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yangke">
+    <rdfs:label xml:lang="zh">阳刻</rdfs:label>
+    <rdfs:label xml:lang="en">Cameo Carving</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+  </owl:Class>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yangke">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">阳刻</rdfs:label>
+    <rdfs:label xml:lang="en">Cameo Carving</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#madeBy">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Maker"/>
+    <rdfs:label xml:lang="zh">制作</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#belongsToDynasty">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Dynasty"/>
+    <rdfs:label xml:lang="zh">属朝代</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#belongsToReign">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">属年号</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasShape">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shape"/>
+    <rdfs:label xml:lang="zh">器形为</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasGlaze">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Glaze"/>
+    <rdfs:label xml:lang="zh">施釉</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasClay">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Clay"/>
+    <rdfs:label xml:lang="zh">用泥</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasMotif">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Motif"/>
+    <rdfs:label xml:lang="zh">饰以</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasTechnique">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DecorationTechnique"/>
+    <rdfs:label xml:lang="zh">施技法</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#hasInscription">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription"/>
+    <rdfs:label xml:lang="zh">带款</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#collectedAt">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Collection"/>
+    <rdfs:label xml:lang="zh">藏于</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#imitates">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">仿</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#reignOf">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:range rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Dynasty"/>
+    <rdfs:label xml:lang="zh">属朝代</rdfs:label>
+  </owl:ObjectProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#inscriptionText">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="zh">款识文字</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#inscriptionScript">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="zh">字体</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#inscriptionPosition">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="zh">款识位置</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#inscriptionShape">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Inscription"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="zh">款识印形</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#height">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">通高 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#mouthDiameter">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">口径 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#footDiameter">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">足径 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#bottomDiameter">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">底径 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#length">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">长 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#width">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">宽 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#footDistance">
+    <rdfs:domain rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="zh">足距 / cm</rdfs:label>
+  </owl:DatatypeProperty>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Dynasty"/>
+    <rdfs:label xml:lang="zh">明</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Dynasty"/>
+    <rdfs:label xml:lang="zh">清</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yongle">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">永乐</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Xuande">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">宣德</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Chenghua">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">成化</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Hongzhi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">弘治</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Zhengde">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">正德</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Jiajing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">嘉靖</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Wanli">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">万历</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kangxi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">康熙</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Yongzheng">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">雍正</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qianlong">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">乾隆</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Jiaqing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">嘉庆</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Daoguang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">道光</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Xianfeng">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">咸丰</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Tongzhi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">同治</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Guangxu">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">光绪</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Xuantong">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">宣统</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Longqing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">隆庆</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Taichang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">泰昌</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Tianqi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">天启</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Chongzhen">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">崇祯</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Ming"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Shunzhi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ReignPeriod"/>
+    <rdfs:label xml:lang="zh">顺治</rdfs:label>
+    <reignOf rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Qing"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JingdezhenImperialKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">景德镇御窑厂 / 景德镇官窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YixingKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宜兴窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#LongquanKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">龙泉窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DehuaKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">德化窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#CizhouKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">磁州窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuanKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宋官窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#RuKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宋汝窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GeKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宋哥窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JunKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宋钧窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DingKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">宋定窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JingdezhenCivilianKiln">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Kiln"/>
+    <rdfs:label xml:lang="zh">景德镇民窑</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShiDabin">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">时大彬</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChenMingyuan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">陈鸣远</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GongChun">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">供春</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XuYouquan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">徐友泉</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChenZhongmei">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">陈仲美</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YangPengnian">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">杨彭年</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChenMansheng">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">陈曼生</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#HuangYulin">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">黄玉麟</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TangYing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">唐英 / 督陶官</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ChenYongqing">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">陈用卿</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShaoYuanxiang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">邵元祥</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XiangShengsi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">项圣思</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShaoYoulan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">邵友兰</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShaoYouting">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">邵友廷</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZhuShimei">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">朱石梅</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#JiangZhenxiang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">蒋贞祥</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#FanDasheng">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">范大生</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ShaoBangqi">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">邵邦祈</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#YuGuoliang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">俞国良</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#WuDacheng">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">吴大澂</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#DuanFang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Craftsman"/>
+    <rdfs:label xml:lang="zh">端方</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#QingCourtCollection">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Collection"/>
+    <rdfs:label xml:lang="zh">清宫旧藏</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#GuwuChenliesoCollection">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Collection"/>
+    <rdfs:label xml:lang="zh">古物陈列所旧藏</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#NewAcquisition">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Collection"/>
+    <rdfs:label xml:lang="zh">新入藏 / 新字号</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#BaohuaAn">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio"/>
+    <rdfs:label xml:lang="zh">宝华庵</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#XingyouHengTang">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio"/>
+    <rdfs:label xml:lang="zh">行有恒堂</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#KeZhai">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio"/>
+    <rdfs:label xml:lang="zh">愙斋 / 吴大澂</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#TaoZhai">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio"/>
+    <rdfs:label xml:lang="zh">陶斋 / 端方</rdfs:label>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#ZiyiXuan">
+    <rdf:type rdf:resource="https://parksnoopy-undergraduate.github.io/ontology/static/data/schema.rdf#Studio"/>
+    <rdfs:label xml:lang="zh">自怡轩</rdfs:label>
+  </owl:NamedIndividual>
+
+</rdf:RDF>
