@@ -40,11 +40,7 @@ static/data/schema.json
 static/data/cache.json
 ```
 
-Hosted page:
-
-```text
-https://parksnoopy-undergraduate.github.io/ontology/
-```
+[Hosted page](https://parksnoopy-undergraduate.github.io/ontology/)
 
 The deployed page is already served from `parksnoopy-undergraduate.github.io` under `/ontology/`. Runtime paths are:
 
@@ -58,8 +54,6 @@ The deployed page is already served from `parksnoopy-undergraduate.github.io` un
 ```
 
 No runtime `/api/...` backend exists on GitHub Pages. The hosted `/ontology/` route uses CSR/BYOK/static-cache mode and skips startup `/api/config` probing.
-
-See [`SYSTEM.md`](SYSTEM.md) for implemented modules, usage flow, output contract, deployment notes, and limitations.
 
 ## Configure provider defaults
 
