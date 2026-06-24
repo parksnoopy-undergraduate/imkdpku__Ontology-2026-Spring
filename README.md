@@ -1,9 +1,5 @@
 # 明清宫廷瓷器知识图谱
 
-Static client-side app for extracting and viewing Ming-Qing court ceramics knowledge graphs. Full system write-up lives in [`SYSTEM.md`](SYSTEM.md).
-
-No Python backend is required for the web UI. The site runs from `index.html` + `static/` and can publish directly to GitHub Pages or be staged by the parent Pages shell under `/ontology/`.
-
 ## What it does
 
 ```text
